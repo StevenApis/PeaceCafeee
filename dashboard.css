@@ -1,0 +1,285 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #000;
+  color: white;
+  font-family: "Poppins", sans-serif;
+}
+
+header {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  padding: 25px 80px;
+  z-index: 100;
+}
+
+.logo h2 {
+  font-family: "Cormorant Garamond", serif;
+  letter-spacing: 3px;
+}
+
+.logo span {
+  font-size: 12px;
+  color: #d8b16c;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+  margin-left: 30px;
+  font-size: 14px;
+}
+
+.hero img {
+  width: 100%;
+  height: 550px;
+  object-fit: cover;
+}
+
+.about {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  padding: 100px;
+  align-items: center;
+}
+
+.about small {
+  color: #c79a56;
+  letter-spacing: 3px;
+}
+
+.about h2 {
+  font-size: 55px;
+  font-family: "Cormorant Garamond", serif;
+  color: #d8b16c;
+  margin: 10px 0 20px;
+}
+
+.about p {
+  line-height: 1.9;
+  opacity: 0.8;
+  margin-bottom: 15px;
+}
+
+.about button {
+  padding: 12px 30px;
+  background: #d8b16c;
+  border: none;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.about-right img {
+  width: 100%;
+  border-radius: 4px;
+}
+
+.promo {
+  background: #efefef;
+  padding: 100px 80px;
+  text-align: center;
+  color: #222;
+}
+
+.promo h2 {
+  font-size: 50px;
+  font-family: "Cormorant Garamond", serif;
+  margin-bottom: 50px;
+}
+
+.cards {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+}
+
+.card {
+  background: white;
+  width: 320px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.card h3 {
+  margin: 15px;
+}
+
+.card p {
+  padding: 0 15px;
+  font-size: 14px;
+}
+
+.card button {
+  margin: 20px;
+  padding: 10px 20px;
+  border: none;
+  background: #d8b16c;
+  color: white;
+}
+
+.menu {
+  padding: 100px;
+  background: #000;
+}
+
+.menu h2 {
+  text-align: center;
+  font-size: 55px;
+  font-family: "Cormorant Garamond", serif;
+  color: #d8b16c;
+  margin-bottom: 60px;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.item img {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-right: 20px;
+}
+
+.item h4 {
+  margin-bottom: 5px;
+}
+
+.item span {
+  color: #d8b16c;
+}
+
+/* FOOTER */
+footer {
+  background: #1a1a1a;
+  color: white;
+  padding: 60px 80px 30px;
+  border-top: 1px solid #d8b16c;
+}
+
+.footer-content {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+.footer-section h3 {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 28px;
+  color: #d8b16c;
+  margin-bottom: 15px;
+}
+
+.footer-section h4 {
+  color: #d8b16c;
+  margin-bottom: 15px;
+  font-size: 16px;
+}
+
+.footer-section p {
+  line-height: 1.8;
+  opacity: 0.8;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.footer-section ul {
+  list-style: none;
+}
+
+.footer-section ul li {
+  margin-bottom: 10px;
+}
+
+.footer-section ul li a {
+  text-decoration: none;
+  color: white;
+  opacity: 0.8;
+  font-size: 14px;
+  transition: color 0.3s ease;
+}
+
+.footer-section ul li a:hover {
+  color: #d8b16c;
+}
+
+.social-links {
+  display: flex;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.social-links a {
+  display: inline-block;
+  width: 40px;
+  height: 40px;
+  background: #d8b16c;
+  color: #000;
+  text-decoration: none;
+  text-align: center;
+  line-height: 40px;
+  border-radius: 50%;
+  transition: background 0.3s ease;
+}
+
+.social-links a:hover {
+  background: #ffce4e;
+}
+
+.footer-bottom {
+  text-align: center;
+  padding-top: 30px;
+  border-top: 1px solid #444;
+  opacity: 0.7;
+  font-size: 14px;
+}
+
+/* Responsive Footer */
+@media (max-width: 1024px) {
+  .footer-content {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+  }
+  
+  footer {
+    padding: 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .footer-content {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+  
+  footer {
+    padding: 30px 20px;
+  }
+  
+  header {
+    padding: 25px 20px;
+  }
+}
